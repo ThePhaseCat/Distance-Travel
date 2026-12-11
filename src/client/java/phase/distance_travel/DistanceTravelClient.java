@@ -60,7 +60,7 @@ public class DistanceTravelClient implements ClientModInitializer {
 	@Override
 	public void onInitializeClient() {
 
-		MidnightConfig.init("distance_travel", DT_Config.class);
+		MidnightConfig.register("distance_travel", DT_Config.class);
 
 		LOGGER.info("Distance Travel client started!");
 
